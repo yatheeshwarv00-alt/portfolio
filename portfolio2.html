@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yatheeshwar V – Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/name-effect.js"></script>
+  <script defer src="js/accordion.js"></script>
+  <script defer src="js/copy-email.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <span>Yatheeshwar V</span>
+      <nav>
+        <a class="hide" href="#about">About</a>
+        <a class="hide" href="#work">Work</a>
+        <a href="#contact">Contact</a>
+        <button id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+      </nav>
+    </div>
+    <header class="hero">
+      <h1 class="name" id="name" aria-label="Yatheeshwar V">Yatheeshwar V</h1>
+      <div class="role">
+        <p>BE CSE student at Panimalar Engineering College, <em>learning by building projects.</em></p>
+        <span class="hint">Move your cursor over my name.</span>
+      </div>
+    </header>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div>Python &nbsp;✦&nbsp; OpenCV &nbsp;✦&nbsp; Oracle SQL &nbsp;✦&nbsp; DBMS &nbsp;✦&nbsp; Computer Science &nbsp;✦&nbsp; Teamwork &nbsp;✦&nbsp; GitHub &nbsp;✦&nbsp; Python &nbsp;✦&nbsp; OpenCV &nbsp;✦&nbsp; Oracle SQL &nbsp;✦&nbsp; DBMS &nbsp;✦&nbsp; Computer Science &nbsp;✦&nbsp; Teamwork &nbsp;✦&nbsp; GitHub &nbsp;✦&nbsp;</div>
+  </div>
+
+  <main class="wrap">
+    <section id="about" class="about">
+      <div>
+        <h2>About</h2>
+        <p>I’m a second-year BE Computer Science and Engineering student at Panimalar Engineering College. I enjoy learning by building things with my team.</p>
+        <p>So far I’ve worked on a face recognition project in Python and a database project in Oracle SQL, and I’m looking to learn more with every project.</p>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>Python</li><li>OpenCV</li><li>Oracle SQL</li>
+          <li>DBMS</li><li>Teamwork</li><li>HTML &amp; CSS (learning)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Projects</h2>
+      <div class="proj" data-open="false">
+        <button type="button" aria-expanded="false">
+          <span class="t">Face Recognition</span><span class="y">Year 1 <span class="plus" aria-hidden="true">+</span></span>
+        </button>
+        <div class="panel"><div><div class="in"><div>
+          <p>A team project from the end of my first year: a face recognition program built in Python using OpenCV.</p>
+          <p class="tags">Python, OpenCV, Teamwork</p>
+        </div></div></div></div>
+      </div>
+      <div class="proj" data-open="false">
+        <button type="button" aria-expanded="false">
+          <span class="t">Shopping Mall Database</span><span class="y">Year 2 <span class="plus" aria-hidden="true">+</span></span>
+        </button>
+        <div class="panel"><div><div class="in"><div>
+          <p>A team project for my 3rd semester DBMS course: we designed a database for a local shopping mall using Oracle SQL.</p>
+          <p class="tags">Oracle SQL, DBMS, Teamwork</p>
+        </div></div></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <h2>Let’s connect.</h2>
+        <div class="mail">
+          <a href="mailto:yatheeshwarv00@gmail.com">yatheeshwarv00@gmail.com</a>
+          <button id="copy" type="button">Copy email</button>
+        </div>
+        <div class="links">
+          <a href="https://github.com/yatheeshwarv00-alt">GitHub: yatheeshwarv00-alt</a>
+          <a href="tel:+918098002480">Mobile: 8098002480</a>
+        </div>
+      </div>
+    </section>
+    <footer>© 2026 Yatheeshwar V. Built by hand with HTML, CSS and JavaScript.</footer>
+  </main>
+</body>
+</html>

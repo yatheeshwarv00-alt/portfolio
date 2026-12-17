@@ -1,0 +1,99 @@
+section {
+  padding: clamp(2.5rem, 7vw, 5rem) 0;
+}
+
+h2 {
+  font-family: var(--display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: -.02em;
+  margin: 0 0 1.5rem;
+  font-weight: 700;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem 4rem;
+}
+
+.about p { margin: 0 0 1rem; max-width: 60ch; }
+
+.skills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.skills li {
+  border: 2px solid var(--ink);
+  border-radius: 99px;
+  padding: .15rem .9rem;
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.skills li:nth-child(3n) {
+  background: var(--pop);
+  color: #15133D;
+  border-color: var(--pop);
+}
+
+.proj { border-top: 2px solid var(--ink); }
+.proj:last-child { border-bottom: 2px solid var(--ink); }
+
+.proj button {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.1rem 0;
+  font-family: var(--display);
+}
+
+.proj button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.proj .t {
+  font-size: clamp(1.8rem, 5vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -.03em;
+  line-height: 1.05;
+  transition: transform .25s, color .25s;
+}
+
+.proj button:hover .t { transform: translateX(.6rem); color: var(--accent); }
+
+.proj .y {
+  font-size: 1rem;
+  color: var(--muted);
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.proj .plus {
+  display: inline-grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 1.3rem;
+  transition: transform .25s;
+}
+
+.proj[data-open="true"] .plus { transform: rotate(45deg); background: var(--accent); }
+.panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s; }
+.proj[data-open="true"] .panel { grid-template-rows: 1fr; }
+.panel > div { overflow: hidden; }
+.panel .in { display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; padding: 0 0 1.6rem; }
+.panel p { margin: 0; max-width: 52ch; }
+.tags { font-family: var(--display); font-size: .95rem; color: var(--muted); margin-top: .6rem !important; }

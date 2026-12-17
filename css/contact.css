@@ -1,0 +1,77 @@
+.go {
+  font-family: var(--display);
+  font-weight: 600;
+  background: var(--ink);
+  color: var(--bg);
+  text-decoration: none;
+  padding: .6rem 1.2rem;
+  border-radius: 99px;
+  align-self: start;
+}
+
+.go:hover {
+  background: var(--accent);
+}
+
+.contact {
+  background: #0B2A40;
+  color: #EAF6FF;
+  border: 1px solid #8FD3FF55;
+  border-radius: 28px;
+  padding: clamp(1.8rem, 6vw, 4rem);
+  margin-bottom: 3rem;
+}
+
+.contact h2 {
+  font-size: clamp(2.4rem, 8vw, 5.5rem);
+  line-height: .95;
+  margin-bottom: 1.5rem;
+}
+
+.mail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.mail a {
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 3.6vw, 2rem);
+  font-weight: 600;
+  color: var(--pop);
+}
+
+#copy {
+  font: 600 1rem var(--display);
+  background: var(--pop);
+  color: #15133D;
+  border: 0;
+  border-radius: 99px;
+  padding: .55rem 1.1rem;
+  cursor: pointer;
+}
+
+.links {
+  display: flex;
+  gap: 1.4rem;
+  margin-top: 1.6rem;
+  font-family: var(--display);
+}
+
+footer {
+  padding: 0 0 2.5rem;
+  color: var(--muted);
+  font-family: var(--display);
+  font-size: .95rem;
+}
+
+@media (max-width: 720px) {
+  .about { grid-template-columns: 1fr; }
+  .hint, .bar nav a.hide { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker div { animation: none; padding-left: 0; }
+  * { transition: none !important; }
+}
